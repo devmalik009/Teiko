@@ -1,4 +1,4 @@
-# Loblaw Bio Immune Cell Analysis
+# Bio Immune Cell Analysis
 
 This project loads immune cell count data from `Data/cell-count.csv` into SQLite, generates the required analysis outputs for Parts 1-4, and provides a small interactive dashboard to explore the results.
 
