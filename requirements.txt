@@ -1,0 +1,4 @@
+pandas==1.4.2
+matplotlib==3.5.1
+scipy==1.7.3
+streamlit==1.37.1
